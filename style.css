@@ -1,0 +1,56 @@
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(120deg,#ff9a9e,#a18cd1,#87cefa);
+background-size:300% 300%;
+animation:moveBg 10s infinite;
+color:white;
+}
+
+@keyframes moveBg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+header{
+text-align:center;
+padding:50px;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:10px;
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(10px);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.card{
+width:80%;
+margin:20px auto;
+padding:20px;
+background:rgba(255,255,255,0.15);
+border-radius:15px;
+backdrop-filter:blur(10px);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:10px;
+}
+
+.box{
+padding:40px;
+background:rgba(255,255,255,0.3);
+text-align:center;
+border-radius:10px;
+}
